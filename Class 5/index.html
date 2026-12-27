@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 5</title>
+</head>
+
+<body>
+    <!-- Tables in HTML -->
+    <h1>Table</h1>
+    <table style="border: 1px solid;">
+        <caption style="border: 1px solid;">My Daily Routine</caption>
+        <thead>
+            <tr>
+                <th style="border: 1px solid;" colspan="2" scope="col">Time</th>
+                <th style="border: 1px solid;" scope="col">Activity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th style="border: 1px solid;" scope="row">Morning</th>
+                <td style="border: 1px solid;"><time datetime="8:00 AM">7:00 AM</time></td>
+                <td style="border: 1px solid;">Wake up</td>
+            </tr>
+            <tr>
+                <th style="border: 1px solid;" scope="row">Noon</th>
+                <td style="border: 1px solid;"><time datetime="8:00 AM">8:00 AM</time>
+                    <time datetime="1:00 PM">- 1:00 PM</time>
+                </td>
+                <td style="border: 1px solid;">College</td>
+            </tr>
+            <tr>
+                <th style="border: 1px solid;" scope="row">Afternoon</th>
+                <td style="border: 1px solid;"><time datetime="1:00 PM">1:00 PM</time>
+                    <time datetime="3:00 PM">- 3:00 PM</time>
+                </td>
+                <td style="border: 1px solid;" scope="row">Coding Practice</td>
+            </tr>
+            <tr>
+                <th style="border: 1px solid;" scope="row">Evening</th>
+                <td style="border: 1px solid;"><time datetime="3:00 PM">3:00 PM</time>
+                    <time datetime="5:00 PM">- 5:00 PM</time>
+                </td>
+                <td style="border: 1px solid;">Cricket</td>
+            </tr>
+            <tr>
+                <th style="border: 1px solid;" scope="row">Dusk</th>
+                <td style="border: 1px solid;"><time datetime="5:00 PM">5:00 PM</time>
+                    <time datetime="8:00 PM">- 8:00 PM</time>
+                </td>
+                <td style="border: 1px solid;">Study</td>
+            </tr>
+            <tr>
+                <th style="border: 1px solid;" rowspan="2" scope="row">Night</th>
+                <td rowspan="2" style="border: 1px solid;">Other Time</td>
+                <td style="border: 1px solid;">Sleep</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid;">Rest</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">This is what I do in my 5 days Schedule</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
+<!-- <!-Row merge the columns and its value decided that how much columns are merged -->
+<!-- Rowspan merge the row and its value decided that how much row are merged -->
+<!-- We have separate semantic tags for the table such as thead,caption tag telling what the table is about,tbody -->
+ <!-- Every row might itself had header -->
+  <!-- &nbsp is used for space -->
+   <!-- Scope Attribute tells us which heading belongs to what -->
